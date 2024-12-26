@@ -1,1 +1,7 @@
-Welcome to the apparition-link-sdk wiki!
+Apparition SDK offers deep linking that help you grow your apps and websites. These deep links support both link sharing and invites with full attribution and analytics.
+
+[Android](https://github.com/Startappz/apparition-link-sdk/wiki/android)
+
+[iOS](https://github.com/Startappz/apparition-link-sdk/wiki/ios)
+
+[Common (KMP)](https://github.com/Startappz/apparition-link-sdk/wiki/kmp)
