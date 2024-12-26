@@ -25,7 +25,7 @@ dependencies {
 
 Sync your project with Gradle files.
 
-### 2. Initialize SDK
+### 3. Initialize SDK
 
 ```kotlin
 class MyApp : Application() {
