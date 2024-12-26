@@ -1,7 +1,7 @@
 Steps for basic integration of the Android SDK.
 
 ### 1. Configure App
-Start by configuring the links on the website and generate an API KEY.
+Start by configuring the links on the website and generate an API KEY. Find more details [here](https://github.com/Startappz/apparition-link-sdk/wiki/Configure-Dashboard)
 
 ### 2. Integrate SDK 
 
