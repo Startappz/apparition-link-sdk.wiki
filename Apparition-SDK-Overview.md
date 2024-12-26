@@ -1,4 +1,4 @@
-Apparition SDKs deep linking that help you grow your apps and websites. These deep links support both link sharing and invites with full attribution and analytics.
+Apparition SDK offers deep linking that help you grow your apps and websites. These deep links support both link sharing and invites with full attribution and analytics.
 
 [Android](https://github.com/Startappz/apparition-link-sdk/wiki/android)
 
