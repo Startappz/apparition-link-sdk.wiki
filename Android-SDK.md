@@ -65,3 +65,11 @@ class MainActivity : ComponentActivity() {
     }
 }
 ```
+
+### 4. Minification and obfuscation
+
+If the project is [minified or obfuscated](https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-native-distribution.html#minification-and-obfuscation) then the following proguard rule must be included;
+
+```
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+```
